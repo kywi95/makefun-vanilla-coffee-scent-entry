@@ -4,6 +4,7 @@ Writes the short recipe (1-800 characters) to /output/entry.txt,
 where the bounty gate reads it. /output is created if needed.
 
 A simmer pot that smells like a hotel lobby with a bakery.
+Gentle heat keeps the coffee round instead of bitter.
 """
 
 import os
